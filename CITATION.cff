@@ -1,0 +1,59 @@
+cff-version: 1.2.0
+message: "If you use this page, please cite the article below and the main repository, https://github.com/aalbata/temporal-calibration-malware. The MIT License covers the code; the two examples are derived from BODMAS and LAMDA and remain subject to the terms of those datasets."
+type: software
+title: "Calibration check for malware detectors"
+authors:
+  - family-names: "Al Bataineh"
+    given-names: "Ali"
+    affiliation: "Higher Colleges of Technology"
+    orcid: "https://orcid.org/0000-0001-9530-7950"
+  - family-names: "Gdeisat"
+    given-names: "Munther"
+    affiliation: "Higher Colleges of Technology"
+  - family-names: "Aburomman"
+    given-names: "Ali"
+    affiliation: "Higher Colleges of Technology"
+  - family-names: "Almasri"
+    given-names: "Suleiman"
+    affiliation: "Higher Colleges of Technology"
+  - family-names: "Alarabeyyat"
+    given-names: "Abdulsalam"
+    affiliation: "Higher Colleges of Technology"
+  - family-names: "Alkouz"
+    given-names: "Akram"
+    affiliation: "Higher Colleges of Technology"
+repository-code: "https://github.com/aalbata/calibration-check"
+url: "https://aalbata.github.io/calibration-check/"
+keywords:
+  - malware detection
+  - probability calibration
+  - concept drift
+  - recalibration
+preferred-citation:
+  type: article
+  title: "Temporal Calibration Failure and Delayed Recalibration in Malware Detection"
+  authors:
+    - family-names: "Al Bataineh"
+      given-names: "Ali"
+      affiliation: "Higher Colleges of Technology"
+      orcid: "https://orcid.org/0000-0001-9530-7950"
+    - family-names: "Gdeisat"
+      given-names: "Munther"
+      affiliation: "Higher Colleges of Technology"
+    - family-names: "Aburomman"
+      given-names: "Ali"
+      affiliation: "Higher Colleges of Technology"
+    - family-names: "Almasri"
+      given-names: "Suleiman"
+      affiliation: "Higher Colleges of Technology"
+    - family-names: "Alarabeyyat"
+      given-names: "Abdulsalam"
+      affiliation: "Higher Colleges of Technology"
+    - family-names: "Alkouz"
+      given-names: "Akram"
+      affiliation: "Higher Colleges of Technology"
+  journal: "IEEE Access"
+  volume: 14
+  year: 2026
+  doi: "10.1109/ACCESS.2026.3756572"
+  url: "https://doi.org/10.1109/ACCESS.2026.3756572"
